@@ -1,0 +1,5 @@
+Esta é a primeira frase do nosso arquivo.
+Python é uma linguagem de programação poderosa.
+Persistência de dados é essencial para qualquer aplicação.
+Estamos aprendendo a manipular arquivos em Python.
+Esta é a última frase do arquivo.
